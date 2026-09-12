@@ -1,0 +1,34 @@
+{
+  "label": "Vue PWA Template",
+  "features": [
+    {
+      "value": "tailwind",
+      "label": "Tailwind CSS",
+      "default": true
+    },
+    {
+      "value": "pinia",
+      "label": "Pinia"
+    },
+    {
+      "value": "i18n",
+      "label": "i18n (vue-i18n + polyglot-keeper)"
+    },
+    {
+      "value": "tests",
+      "label": "Unit Tests (vitest)"
+    }
+  ],
+  "demoPagesFeature": "demo-pages",
+  "featureOrder": [
+    {
+      "after": [
+        "tailwind"
+      ],
+      "before": [
+        "i18n",
+        "pinia"
+      ]
+    }
+  ]
+}

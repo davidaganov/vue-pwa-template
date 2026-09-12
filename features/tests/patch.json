@@ -1,8 +1,8 @@
 {
-  "name": "tests",
-  "requires": [],
-  "copy": ["vitest.config.ts", "src/__tests__"],
-  "patches": [],
+  "copy": [
+    "vitest.config.ts",
+    "src/__tests__"
+  ],
   "packageJson": {
     "devDependencies": [
       "vitest",

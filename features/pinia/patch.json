@@ -27,7 +27,8 @@
       "lines": [
         "import { useAppStore } from \"@/stores/app\"",
         "import { computed } from \"vue\""
-      ]
+      ],
+      "optional": true
     },
     {
       "file": "src/components/pages/home/HomeHero.vue",
@@ -35,7 +36,8 @@
       "marker": "// @webstack:hero-store-init",
       "lines": [
         "const appStore = useAppStore()"
-      ]
+      ],
+      "optional": true
     },
     {
       "file": "src/components/pages/home/HomeHero.vue",
@@ -43,7 +45,8 @@
       "marker": "// @webstack:hero-version\nconst appVersion = \"1.0.0\"",
       "lines": [
         "const appVersion = computed(() => appStore.version)"
-      ]
+      ],
+      "optional": true
     },
     {
       "file": "src/__tests__/utils.ts",

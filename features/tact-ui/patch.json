@@ -1,0 +1,22 @@
+{
+  "description": "tact-ui component library (requires Tailwind CSS v4)",
+  "requires": [
+    "tailwind"
+  ],
+  "copy": [
+    "src/assets/styles/lib/tact-ui.css"
+  ],
+  "overwrite": [
+    "src/assets/styles/main.css",
+    "src/components/ui/UiButton.vue"
+  ],
+  "packageJson": {
+    "dependencies": {
+      "tact-ui": "^1.2.5",
+      "reka-ui": "^2.11.0",
+      "@lucide/vue": "^1.75.0",
+      "@vueuse/core": "^14.4.0",
+      "@internationalized/date": "^3.12.4"
+    }
+  }
+}

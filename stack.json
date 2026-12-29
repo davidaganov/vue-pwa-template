@@ -7,6 +7,10 @@
       "default": true
     },
     {
+      "value": "tact-ui",
+      "label": "tact-ui (Component Library)"
+    },
+    {
       "value": "pinia",
       "label": "Pinia"
     },
@@ -26,6 +30,7 @@
         "tailwind"
       ],
       "before": [
+        "tact-ui",
         "i18n",
         "pinia"
       ]

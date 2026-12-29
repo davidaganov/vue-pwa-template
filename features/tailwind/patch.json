@@ -1,7 +1,4 @@
 {
-  "requires": [
-    "demo-pages"
-  ],
   "copy": [
     "src/assets/styles/main.css",
     "src/assets/styles/lib/tailwind.css",

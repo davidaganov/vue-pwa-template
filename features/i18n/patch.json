@@ -67,7 +67,8 @@
       "marker": "<!-- @webstack:hero-badge -->Template v{{ appVersion }}",
       "lines": [
         "{{ $t(\"home.badge\", { version: appVersion }) }}"
-      ]
+      ],
+      "optional": true
     },
     {
       "file": "src/components/pages/home/HomeHero.vue",
@@ -75,7 +76,8 @@
       "marker": "<!-- @webstack:hero-title -->Vue PWA",
       "lines": [
         "{{ $t(\"home.hero.title\") }}"
-      ]
+      ],
+      "optional": true
     },
     {
       "file": "src/components/pages/home/HomeHero.vue",
@@ -83,7 +85,8 @@
       "marker": "<!-- @webstack:hero-subtitle -->Starter Template",
       "lines": [
         "{{ $t(\"home.hero.subtitle\") }}"
-      ]
+      ],
+      "optional": true
     },
     {
       "file": "src/components/pages/home/HomeHero.vue",
@@ -91,7 +94,8 @@
       "marker": "<!-- @webstack:hero-description -->A modern Vue 3 PWA template with offline support, auto-updates, and touch-optimized interface.",
       "lines": [
         "{{ $t(\"home.hero.description\") }}"
-      ]
+      ],
+      "optional": true
     },
     {
       "file": "src/components/pages/home/HomeActions.vue",
@@ -99,7 +103,8 @@
       "marker": "<!-- @webstack:home-actions-get-started -->Get Started",
       "lines": [
         "{{ $t(\"home.actions.getStarted\") }}"
-      ]
+      ],
+      "optional": true
     },
     {
       "file": "src/components/pages/home/HomeActions.vue",
@@ -107,7 +112,8 @@
       "marker": "<!-- @webstack:home-actions-read-more -->Read More",
       "lines": [
         "{{ $t(\"home.actions.readMore\") }}"
-      ]
+      ],
+      "optional": true
     },
     {
       "file": "src/components/pages/about/AboutPage.vue",
@@ -115,7 +121,8 @@
       "marker": "<!-- @webstack:about-title -->About",
       "lines": [
         "{{ $t(\"about.title\") }}"
-      ]
+      ],
+      "optional": true
     },
     {
       "file": "src/components/pages/about/AboutPage.vue",
@@ -123,7 +130,8 @@
       "marker": "<!-- @webstack:about-description -->This template is a starting point for your Vue 3 PWA project.",
       "lines": [
         "{{ $t(\"about.description\") }}"
-      ]
+      ],
+      "optional": true
     },
     {
       "file": "src/components/pages/about/AboutPage.vue",
@@ -131,7 +139,8 @@
       "marker": "<!-- @webstack:about-return-button -->← Return",
       "lines": [
         "{{ $t(\"about.returnButton\") }}"
-      ]
+      ],
+      "optional": true
     },
     {
       "file": "src/components/pages/about/AboutInfo.vue",
@@ -141,7 +150,8 @@
         "import { useI18n } from \"vue-i18n\"",
         "",
         "const { t } = useI18n()"
-      ]
+      ],
+      "optional": true
     },
     {
       "file": "src/components/pages/about/AboutInfo.vue",
@@ -154,7 +164,8 @@
         "  { title: t(\"about.features.tailwind\"), icon: \"🎨\" },",
         "  { title: t(\"about.features.pinia\"), icon: \"📦\" },",
         "  { title: t(\"about.features.tests\"), icon: \"🧪\" }"
-      ]
+      ],
+      "optional": true
     },
     {
       "file": "src/layouts/default.vue",
@@ -162,7 +173,8 @@
       "marker": "// @webstack:layout-imports",
       "lines": [
         "import UiLanguageSwitcher from \"@/components/ui/UiLanguageSwitcher.vue\""
-      ]
+      ],
+      "optional": true
     },
     {
       "file": "src/layouts/default.vue",
@@ -170,7 +182,8 @@
       "marker": "<!-- @webstack:layout-top-bar -->",
       "lines": [
         "<UiLanguageSwitcher />"
-      ]
+      ],
+      "optional": true
     },
     {
       "file": "src/__tests__/utils.ts",
